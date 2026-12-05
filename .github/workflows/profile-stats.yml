@@ -1,0 +1,75 @@
+name: Update Profile Stats Cards
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # 01:30 WIB daily
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  stats-cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate dark stats card (Catppuccin Mocha)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&border_color=313244&border_radius=12&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4&icon_color=94E2D5&ring_color=89B4FA"
+          path: profile/stats-dark.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate light stats card (Catppuccin Latte)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: "username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&border_color=CCD0DA&border_radius=12&bg_color=EFF1F5&title_color=8839EF&text_color=4C4F69&icon_color=179299&ring_color=1E66F5"
+          path: profile/stats-light.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate dark top languages card (Catppuccin Mocha)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&border_color=313244&border_radius=12&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4"
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate light top languages card (Catppuccin Latte)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&border_color=CCD0DA&border_radius=12&bg_color=EFF1F5&title_color=8839EF&text_color=4C4F69"
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Commit and push stats SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/stats-*.svg profile/top-langs-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile stats cards [skip ci]"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
+          fi

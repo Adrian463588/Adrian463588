@@ -1,0 +1,32 @@
+{
+  "type": "normal",
+  "fileName": "profile-cyber-genome.svg",
+  "backgroundColor": "#EFF1F5",
+  "foregroundColor": "#4C4F69",
+  "strongColor": "#8839EF",
+  "weakColor": "#6C6F85",
+  "radarColor": "#179299",
+  "growingAnimation": true,
+  "contribColors": [
+    "#CCD0DA",
+    "#94E2D5",
+    "#7287FD",
+    "#1E66F5",
+    "#8839EF"
+  ],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#1E1E2E",
+    "foregroundColor": "#CDD6F4",
+    "strongColor": "#CBA6F7",
+    "weakColor": "#A6ADC8",
+    "radarColor": "#94E2D5",
+    "contribColors": [
+      "#313244",
+      "#45475A",
+      "#89B4FA",
+      "#94E2D5",
+      "#CBA6F7"
+    ]
+  }
+}
