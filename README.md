@@ -250,26 +250,29 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
   <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
   <img height="190" alt="Adrian's GitHub statistics" src="./profile/stats-dark.svg" />
-</picture>
-<picture>
+</picture> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
   <img height="190" alt="Adrian's most used programming languages" src="./profile/top-langs-dark.svg" />
 </picture>
 
-<br/><br/>
+<br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-mocha&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-latte&hide_border=true" />
-  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-mocha&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-mocha&border_radius=12&border=313244&card_width=495&card_height=195" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-latte&border_radius=12&border=CCD0DA&card_width=495&card_height=195" />
+  <img height="190" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-mocha&border_radius=12&border=313244&card_width=495&card_height=195" />
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Adrian463588&theme=dracula&utcOffset=7" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Adrian463588&theme=default&utcOffset=7" />
+  <img height="190" alt="Productive coding hours (UTC+7)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Adrian463588&theme=dracula&utcOffset=7" />
 </picture>
 
-<br/><br/>
+<br/>
 
 <img width="100%" alt="Animated 3D contribution graph" src="./profile-3d-contrib/profile-cyber-genome.svg" />
 
-<br/><br/>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adrian463588/Adrian463588/output/snake-dark.svg" />
