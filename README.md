@@ -1,5 +1,5 @@
 <!--
-  ADRIAN SYAH ABIDIN — Cyber Genome: Organized Chaos
+  ADRIAN SYAH ABIDIN — Cyber Genome
   Palette: Catppuccin Mocha (dark) & Catppuccin Latte (light)
 -->
 
@@ -19,13 +19,11 @@
 
 ---
 
-## A little about this human
+## About me
 
-Hey, I'm Adrian. I'm an Information Engineering student at **Universitas Gadjah Mada (UGM)** who builds software, tests software, and sometimes builds software specifically to test other software. It's a surprisingly efficient cycle.
+Hey, I'm Adrian. I'm an Information Engineering student at **Universitas Gadjah Mada (UGM)** who builds software, tests software, and sometimes builds software just to test other software. Across internships and freelance QA work at **Berijalan Techno Center (Astra Credit Companies)**, **Qiscus**, **Tokopedia**, and **Bitbybit Studio**, I've mostly been paid to break staging builds so real users don't have to.
 
-Over the past couple of years, teams at **Berijalan Techno Center (Astra Credit Companies)**, **Qiscus**, **Tokopedia**, and **Bitbybit Studio** have paid me to break their staging apps so real users wouldn't have to. My favorite bugs are the ones users never get to meet.
-
-Outside QA and client work, I spend way too much time building offline-first Android apps, Rust desktop tools, hardened CI/CD pipelines, and wearable biosignal experiments.
+After hours, I like building tools that keep working when the Wi-Fi dies: offline-first Android apps, Rust desktop utilities, hardened CI pipelines, and wearable biosignal experiments.
 
 ---
 
@@ -33,20 +31,20 @@ Outside QA and client work, I spend way too much time building offline-first And
 
 ```yaml
 adrian:
-  location: Yogyakarta, Indonesia (UTC+7)
-  university: Universitas Gadjah Mada — Information Engineering
-  day_job: Software QA, test automation & DevSecOps
-  side_quests:
-    - Running LLMs & vector search 100% offline on Android phones
-    - Measuring PPG pulse waves off a Galaxy Watch for stress research
-    - Writing Rust desktop tools to replace three browser tabs and a prayer
-  credentials: AWS Cloud Practitioner · CompTIA Security+ · CompTIA Network+ · EC-Council EHE
-  open_to: QA/SDET, Software Engineering, DevSecOps & applied AI roles
+  based_in: Yogyakarta, Indonesia (UTC+7)
+  studying: Information Engineering at Universitas Gadjah Mada
+  work: Software QA, test automation & DevSecOps
+  currently_into:
+    - Offline-first Android apps with local AI & vector search
+    - Wearable PPG/ECG pulse analysis on Galaxy Watch
+    - Rust & Tauri desktop tools for QA and bioinformatics
+  certs: AWS Cloud Practitioner · CompTIA Security+ · CompTIA Network+ · EC-Council EHE
+  status: Open to QA/SDET, Software Engineering, DevSecOps & applied AI roles
 ```
 
 ---
 
-## Places I've debugged things
+## Where I've worked
 
 <table>
 <tr>
@@ -54,14 +52,14 @@ adrian:
 
 **Berijalan Techno Center** *(Astra Credit Companies)*<br/>
 `QC Engineer Trainee & Freelance QC` · `Mar – Oct 2026`<br/>
-Automated Cypress regression suites in Jenkins CI for React credit-collection modernization and tested enterprise financing apps.
+Automated `Cypress` regression suites in `Jenkins` CI for the *Archer Upgrade* React migration, and tested automotive financing workflows (*STNK Alignment*, *Advanced Joint Finance*) in `AOL UniPaaS` & `Magic xpa`.
 
 </td>
 <td width="50%" valign="top">
 
 **Qiscus**<br/>
 `Software QA Engineer Intern` · `Jul – Oct 2025`<br/>
-Tested conversational AI agent integrations across web widgets and WhatsApp channels, owning E2E plans, UAT, and release checks.
+Tested conversational AI agent integrations across web widgets and WhatsApp (*Crystallure*, *Oh My Glam*, *Paragon AI*), owning E2E test plans, UAT, defect reproduction, and release sign-off.
 
 </td>
 </tr>
@@ -70,42 +68,31 @@ Tested conversational AI agent integrations across web widgets and WhatsApp chan
 
 **Tokopedia** *(ByteDance Group)*<br/>
 `QA Engineer Intern` · `Feb – Jun 2025`<br/>
-Ran manual and automated regression suites across Web and Android features on Tokopedia and TikTok Shop before staging releases.
+Ran manual and automated regression suites across Web and Android features on Tokopedia and TikTok Shop, handling bug triage and pre-release checks on staging.
 
 </td>
 <td width="50%" valign="top">
 
 **Bitbybit Studio** *(Favo Group / AsmaraKu)*<br/>
 `Software QA Engineer Intern` · `Nov 2024 – Jul 2025`<br/>
-Paired functional commerce and CRM testing with pre-release security scans (`Nuclei`, `X-Ray`) on AI-assisted shopping flows.
+Combined functional e-commerce and CRM testing with pre-release vulnerability scans (`Nuclei`, `X-Ray`) and input-safety checks on AI-assisted shopping features.
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary>Full timeline &amp; UGM background</summary>
-
-<br/>
-
-- **Berijalan Techno Center — Astra Credit Companies** (`Mar – Oct 2026`): Trained (`Mar – Jul 2026`) and worked freelance (`Jul – Oct 2026`) on *Archer Upgrade* (`Cypress` + `Jenkins` CI for React modernized from `AOL UniPaaS`), plus manual business-workflow testing across *STNK Alignment* and *Advanced Joint Finance Parameter* (`AOL UniPaaS`, `Magic xpa`).
-- **Qiscus** (`Jul – Oct 2025`): Trained and tested conversational AI integrations (*Crystallure*, *Oh My Glam*, *Paragon AI*) across web and WhatsApp; collaborated with engineers to isolate, reproduce, and re-test cross-system defects.
-- **Tokopedia — ByteDance Group** (`Feb – Jun 2025`): Executed pre-release Web and Android regression testing on Tokopedia and TikTok Shop, logging reproducible bug reports and severity triage.
-- **Bitbybit Studio — Favo Group** (`Nov 2024 – Jul 2025`): Tested omnichannel commerce and CRM workflows, scanned for misconfigurations with `X-Ray` and `Nuclei`, and checked input safety on AI-assisted shopping features.
-- **Universitas Gadjah Mada (UGM)** (`2020 – Present`): B.Eng. Information Engineering (*Teknologi Informasi*). Undergraduate research on wearable PPG stress detection across Android and Wear OS.
-
-</details>
+**Education:** Universitas Gadjah Mada (UGM) · B.Eng. Information Engineering (`2020 – Present`) — researching wearable PPG stress detection on Android and Wear OS.
 
 ---
 
-## Things I've brought to life
+## Things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [AutomatePlus](https://github.com/Adrian463588/AutomatePlus)
-Record browser, Android, or API flows once on Windows and export repeatable test suites without cloud lock-in. Built to replace repetitive manual test scripting.
+Record browser, Android, or API flows once on Windows and export repeatable test suites with zero cloud lock-in.
 
 `Active` · [v1.7.1 Releases](https://github.com/Adrian463588/AutomatePlus/releases)
 
@@ -115,7 +102,7 @@ Record browser, Android, or API flows once on Windows and export repeatable test
 <td width="50%" valign="top">
 
 ### [Android Stress Detection](https://github.com/Adrian463588/android-stress-detection)
-Offline Android and Galaxy Watch research prototype estimating stress signals on-device via ONNX, paired with psychometric instruments and local RAG. *(Research prototype, not a medical tool.)*
+Offline Android and Galaxy Watch prototype that runs PPG stress inference on-device via ONNX alongside psychometric scales and local RAG. *(Research prototype, not a medical tool.)*
 
 `Pre-release` · [v0.1.8-rc1](https://github.com/Adrian463588/android-stress-detection/releases/tag/android-v0.1.8-rc1)
 
@@ -127,7 +114,7 @@ Offline Android and Galaxy Watch research prototype estimating stress signals on
 <td width="50%" valign="top">
 
 ### [GenomePlus](https://github.com/Adrian463588/genomeplus)
-Offline Windows bioinformatics and predictive breeding workbench (GRM/GBLUP, SQLite FTS5, local Ollama) built to make quantitative genetics workflows inspectable locally. *(Research use only.)*
+Offline Windows bioinformatics and predictive breeding workbench (GRM/GBLUP, SQLite FTS5, local Ollama) built in Rust and Tauri. *(Research use only.)*
 
 `Active prototype` · `v0.1.0`
 
@@ -137,7 +124,7 @@ Offline Windows bioinformatics and predictive breeding workbench (GRM/GBLUP, SQL
 <td width="50%" valign="top">
 
 ### [ChatBuddy](https://github.com/Adrian463588/ChatBuddy)
-100% offline Android travel companion with two-way live voice translation (`Silero VAD` & `Whisper`), live camera OCR overlays, and local RAG (`sqlite-vec`) when roaming isn't an option.
+Offline Android travel companion with two-way live voice translation (`Silero VAD` & `Whisper`), camera OCR overlays, and local RAG (`sqlite-vec`) when roaming isn't an option.
 
 `Active` · [Releases](https://github.com/Adrian463588/ChatBuddy/releases)
 
@@ -149,7 +136,7 @@ Offline Windows bioinformatics and predictive breeding workbench (GRM/GBLUP, SQL
 <td width="50%" valign="top">
 
 ### [MedBot](https://github.com/Adrian463588/MedBot)
-Private on-device Android health information companion designed for low-connectivity clinics, pairing `LiteRT-LM` inference with evidence-gated retrieval and clinical safety boundaries.
+Private on-device Android medical info assistant built for low-connectivity clinics, pairing `LiteRT-LM` with evidence-gated retrieval and clinical safety guardrails.
 
 `Active` · `Android`
 
@@ -159,7 +146,7 @@ Private on-device Android health information companion designed for low-connecti
 <td width="50%" valign="top">
 
 ### [QuranPlus](https://github.com/Adrian463588/QuranPlus)
-Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahsin drills, and a local `sqlite-vec` AI study assistant.
+Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahsin drills, and a local `sqlite-vec` AI helper.
 
 `Active` · [v1.0.15 Releases](https://github.com/Adrian463588/QuranPlus/releases/latest)
 
@@ -185,7 +172,7 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 
 ---
 
-## What's in my toolbox?
+## Tools I actually use
 
 <div align="center">
 
@@ -210,26 +197,26 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 
 ---
 
-## Down the rabbit hole
+## Current rabbit holes
 
-*Apparently, debugging software wasn't complicated enough, so I started exploring biological signals and genomics.*
+*Debugging software wasn't quite enough trouble, so I wandered into biosignals and genomics too.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### Biomedical signals (PPG &amp; ECG)
-- Preprocessing noisy wearable pulse signals
-- Comparing HRV vs. PRV agreement across devices
-- Researching on-device stress modeling without cloud dependencies
+- Cleaning noisy smartwatch pulse recordings
+- Checking HRV vs. PRV agreement across sensors
+- Testing on-device stress models with no cloud upload
 
 </td>
 <td width="50%" valign="top">
 
 ### Computational biology &amp; genomics
-- Building local bioinformatics and breeding tools in Rust
-- Keeping scientific data pipelines reproducible and inspectable
-- Turning statistical genetics formulas into desktop workflows
+- Building local bioinformatics tools in Rust
+- Keeping data pipelines reproducible and easy to inspect
+- Turning statistical genetics equations into desktop workflows
 
 </td>
 </tr>
@@ -238,15 +225,15 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 
 ### Secure systems &amp; DevSecOps
 - Pinning GitHub Actions to immutable commit SHAs
-- Automating dependency, secret, and vulnerability scans
-- Designing CI gates that catch misconfigurations early
+- Automating secret, dependency, and vulnerability scans
+- Putting CI checks in front of sloppy misconfigurations
 
 </td>
 <td width="50%" valign="top">
 
 ### On-device AI &amp; local retrieval
-- Running quantized LLMs (`LiteRT-LM`, `llama.cpp`) on mobile hardware
-- Embedding vector search inside SQLite (`sqlite-vec`)
+- Running quantized LLMs (`LiteRT-LM`, `llama.cpp`) on phones
+- Running `sqlite-vec` vector search inside SQLite
 - Pairing offline speech (`Whisper`, `Silero VAD`) with local RAG
 
 </td>
@@ -255,7 +242,7 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 
 ---
 
-## My digital heartbeat
+## GitHub activity
 
 <div align="center">
 
@@ -273,31 +260,30 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 <br/><br/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-mocha&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-latte&hide_border=true" />
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Adrian463588&theme=catppuccin-mocha&hide_border=true" />
+</picture>
+
+<br/><br/>
+
+<img width="100%" alt="Animated 3D contribution graph" src="./profile-3d-contrib/profile-cyber-genome.svg" />
+
+<br/><br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adrian463588/Adrian463588/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adrian463588/Adrian463588/output/snake-light.svg" />
   <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/Adrian463588/Adrian463588/output/snake-light.svg" />
 </picture>
 
-<sub><i>The only snake I'm happy to see in my repository.</i></sub>
+<sub><i>The only snake I'm happy to see in my repo.</i></sub>
 
 </div>
-
-<details>
-<summary>3D contribution landscape</summary>
-
-<br/>
-
-<div align="center">
-
-<img width="100%" alt="Animated 3D contribution graph" src="./profile-3d-contrib/profile-cyber-genome.svg" />
-
-</div>
-
-</details>
 
 ---
 
-## Occasionally, I write things down
+## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Advanced Docker Mastery: The Complete Guide to Orchestration, Swarm, & Security](https://medium.com/@adriansyah1230/advanced-docker-mastery-the-complete-guide-to-orchestration-swarm-security-aa32704546e8?source=rss-bde419e52529------2)
@@ -309,7 +295,7 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 
 ---
 
-## Say hello
+## Say hi
 
 Have an interesting problem, a project worth collaborating on, or a role you think fits? My inbox is friendlier than my compiler.
 
