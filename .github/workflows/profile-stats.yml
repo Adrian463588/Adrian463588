@@ -47,7 +47,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&border_color=313244&border_radius=12&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4"
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&border_color=313244&border_radius=12&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4"
           path: profile/top-langs-dark.svg
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -56,7 +56,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&border_color=CCD0DA&border_radius=12&bg_color=EFF1F5&title_color=8839EF&text_color=4C4F69"
+          options: "username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&border_color=CCD0DA&border_radius=12&bg_color=EFF1F5&title_color=8839EF&text_color=4C4F69"
           path: profile/top-langs-light.svg
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
