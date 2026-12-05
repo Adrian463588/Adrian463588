@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="Evolving one commit at a time — Yogyakarta, ID">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      .cursor { animation: blink-light 1.2s steps(1, end) infinite; }
+      @keyframes blink-light {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0.2; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { animation: none !important; }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="54" rx="12" fill="#EFF1F5" stroke="#BCC0CC" stroke-width="1.5"/>
+  <circle cx="28" cy="28" r="4" fill="#179299"/>
+  <circle cx="42" cy="28" r="4" fill="#8839EF"/>
+  <circle cx="56" cy="28" r="4" fill="#1E66F5"/>
+  <text x="76" y="32" class="mono" font-size="12.5" fill="#5C5F77">// evolving one commit at a time · yogyakarta, id<tspan fill="#8839EF" class="cursor"> ▌</tspan></text>
+  <text x="872" y="32" text-anchor="end" class="mono" font-size="12" fill="#179299">cyber-genome.v2</text>
+</svg>

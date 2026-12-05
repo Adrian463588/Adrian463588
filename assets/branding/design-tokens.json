@@ -1,0 +1,60 @@
+{
+  "$schema": "https://design-tokens.org/schema.json",
+  "name": "Cyber Genome — Organized Chaos",
+  "themes": {
+    "mocha": {
+      "appearance": "dark",
+      "colors": {
+        "base": "#1E1E2E",
+        "mantle": "#181825",
+        "crust": "#11111B",
+        "surface": "#313244",
+        "border": "#45475A",
+        "text": "#CDD6F4",
+        "subtext": "#BAC2DE",
+        "muted": "#9399B2",
+        "lavender": "#B4BEFE",
+        "mauve": "#CBA6F7",
+        "teal": "#94E2D5",
+        "blue": "#89B4FA",
+        "pink": "#F5C2E7",
+        "peach": "#FAB387",
+        "green": "#A6E3A1"
+      }
+    },
+    "latte": {
+      "appearance": "light",
+      "colors": {
+        "base": "#EFF1F5",
+        "mantle": "#E6E9EF",
+        "crust": "#DCE0E8",
+        "surface": "#CCD0DA",
+        "border": "#BCC0CC",
+        "text": "#4C4F69",
+        "subtext": "#5C5F77",
+        "muted": "#5C5F77",
+        "mauve": "#8839EF",
+        "teal": "#179299",
+        "blue": "#1E66F5",
+        "pink": "#EA76CB",
+        "peach": "#FE640B",
+        "green": "#2D7A1E"
+      }
+    }
+  },
+  "semanticRoles": {
+    "creativityAndResearch": "lavender / mauve",
+    "scientificComputingAndSuccess": "teal",
+    "softwareEngineeringAndNavigation": "blue",
+    "personalityAndSecondaryAccents": "pink / peach",
+    "supportingContent": "subtext / muted"
+  },
+  "typography": {
+    "sans": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+    "mono": "ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace"
+  },
+  "spacing": {
+    "unit": 4,
+    "scale": [4, 8, 12, 16, 24, 32, 48]
+  }
+}
