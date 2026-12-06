@@ -289,11 +289,11 @@ Offline-first Android app combining a 30-Juz reader, 9-kitab Hadith search, Tahs
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
-- [Advanced Docker Mastery: The Complete Guide to Orchestration, Swarm, & Security](https://medium.com/@adriansyah1230/advanced-docker-mastery-the-complete-guide-to-orchestration-swarm-security-aa32704546e8?source=rss-bde419e52529------2)
+- [Advanced Docker Mastery: The Complete Guide to Orchestration, Swarm, &amp; Security](https://medium.com/@adriansyah1230/advanced-docker-mastery-the-complete-guide-to-orchestration-swarm-security-aa32704546e8?source=rss-bde419e52529------2)
 - [Mengungkap Ancaman Tersembunyi: Analisis Mendalam Malware Android Berkedok Aplikasi PT POS…](https://medium.com/@adriansyah1230/mengungkap-ancaman-tersembunyi-analisis-mendalam-malware-android-berkedok-aplikasi-pt-pos-a139c230fff3?source=rss-bde419e52529------2)
-- [Panduan Recon & Enumeration Bug Bounty (Chime) untuk Pemula](https://medium.com/@adriansyah1230/panduan-recon-enumeration-bug-bounty-chime-untuk-pemula-a37c559d2e72?source=rss-bde419e52529------2)
+- [Panduan Recon &amp; Enumeration Bug Bounty &lpar;Chime&rpar; untuk Pemula](https://medium.com/@adriansyah1230/panduan-recon-enumeration-bug-bounty-chime-untuk-pemula-a37c559d2e72?source=rss-bde419e52529------2)
 - [Write-Up: Digital Forensics Lab 01 — Introduction to Digital Forensics](https://medium.com/@adriansyah1230/write-up-digital-forensics-lab-01-introduction-to-digital-forensics-8f4a07de3fe0?source=rss-bde419e52529------2)
-- [OverTheWire: Bandit Wargame — Complete Write-Up (Level 0–20)](https://medium.com/@adriansyah1230/overthewire-bandit-wargame-complete-write-up-level-0-20-919d4bd113b6?source=rss-bde419e52529------2)
+- [OverTheWire: Bandit Wargame — Complete Write-Up &lpar;Level 0–20&rpar;](https://medium.com/@adriansyah1230/overthewire-bandit-wargame-complete-write-up-level-0-20-919d4bd113b6?source=rss-bde419e52529------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
